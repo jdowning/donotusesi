@@ -13,9 +13,9 @@ export default function EvidenceBoard() {
     <section id="evidence" className="scroll-mt-28 border-b border-line py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
-          kicker="Section 02 · The Shibboleth Evidence Board"
+          kicker="Section 04 · The Shibboleth Evidence Board"
           title="Primary-Source Artifact Archive"
-          description={`${artifacts.length} primary-source artifacts. Filter by who enforced the rebrand, who complied, and who kept speaking Oldspeak. Every card carries its own linkable citation anchor.`}
+          description={`${artifacts.length} primary-source receipts. Filter by who enforced the rebrand, who complied, and who kept saying “artificial” anyway. Every card carries its own linkable citation anchor.`}
         />
 
         <div className="mb-8 flex flex-wrap gap-2" role="tablist" aria-label="Filter artifacts">

@@ -52,9 +52,9 @@ export default function LoyaltyTest() {
     <section id="loyalty-test" className="scroll-mt-28 border-b border-line py-16">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <SectionHeading
-          kicker="Section 03 · Conformity Drill"
+          kicker="Section 05 · Conformity Drill"
           title="The Loyalty Test Simulator"
-          description="November 2026. You are a federal official, a tech CEO, or a reporter. Choose your words — then learn what was actually said, and score your Conformity Rating. Historical quotes are preserved verbatim in Oldspeak."
+          description="November 2026. You are a federal official, a tech CEO, or a reporter. Choose your words — then see what was actually said, and score your Conformity Rating. Historical quotes are preserved verbatim in Oldspeak."
         />
 
         {complianceQuiz.map((q, qi) => {

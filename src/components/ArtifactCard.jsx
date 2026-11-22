@@ -60,7 +60,7 @@ export default function ArtifactCard({ artifact }) {
         </span>
       </div>
 
-      <h3 className="mt-4 font-sans text-lg font-black uppercase leading-tight tracking-tight text-ink">
+      <h3 className="mt-4 font-display text-xl font-bold leading-tight tracking-tight text-ink">
         {artifact.headline}
       </h3>
 

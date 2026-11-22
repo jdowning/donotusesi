@@ -9,7 +9,7 @@ export default function Header() {
     <header className="sticky top-0 z-50">
       {/* Classified strip */}
       <div className="border-b border-mandate/40 bg-mandate/10 px-4 py-1 text-center font-mono text-[10px] font-bold uppercase tracking-[0.35em] text-mandate">
-        Unauthorized archive · Do not distribute · Do not use
+        Unauthorized counter-archive · Fully cited · The Ministry would prefer you didn't read this
       </div>
 
       <div className="border-b border-line bg-bg/90 backdrop-blur">

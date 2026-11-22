@@ -1,12 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg: #0d0e11;
-  --color-card: #16181d;
-  --color-line: #262a31;
-  --color-ink: #eae6df;
-  --color-mandate: #d92b2b;
-  --color-amber: #e5a93c;
+  /* Warm dark palette — same "counter-archive" bones, but human and inviting
+     instead of cold. Warm brown-black surfaces, cream ink, ember accents. */
+  --color-bg: #14110c;
+  --color-card: #1d1912;
+  --color-card-2: #231e15;
+  --color-line: #332c1f;
+  --color-ink: #f2ebdd;
+  --color-mandate: #e1522f;
+  --color-amber: #e8a93b;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 :root {
@@ -20,14 +27,14 @@ html {
 body {
   background-color: var(--color-bg);
   color: var(--color-ink);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
   background: var(--color-mandate);
-  color: #0d0e11;
+  color: #14110c;
 }
 
 /* --- Newspeak substitution badges (shown only in SI mode) --- */
@@ -37,13 +44,13 @@ body {
   margin: 0 0.05em;
   border: 1px solid var(--color-mandate);
   color: var(--color-mandate);
-  background: rgba(217, 43, 43, 0.12);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: rgba(225, 82, 47, 0.12);
+  font-family: var(--font-mono);
   font-size: 0.82em;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  border-radius: 2px;
+  border-radius: 4px;
   white-space: nowrap;
   vertical-align: baseline;
 }
@@ -58,7 +65,7 @@ body {
   display: inline-block;
   max-width: 100%;
   cursor: pointer;
-  border-radius: 2px;
+  border-radius: 4px;
 }
 
 .redacted__content {
@@ -76,14 +83,15 @@ body {
   justify-content: center;
   gap: 6px;
   padding: 0.25em 0.75em;
-  background: #000;
+  background: #14110c;
   border: 1px solid var(--color-mandate);
   color: var(--color-mandate);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.25em;
   text-transform: uppercase;
+  border-radius: 4px;
   transition: opacity 0.25s ease;
 }
 
@@ -105,7 +113,7 @@ body {
   display: inline-block;
   padding: 0.2em 0.55em;
   border: 1px solid;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -113,18 +121,19 @@ body {
   text-transform: uppercase;
   white-space: nowrap;
   transform: rotate(-1deg);
+  border-radius: 4px;
 }
 
 .stamp--si {
   color: var(--color-mandate);
   border-color: var(--color-mandate);
-  background: rgba(217, 43, 43, 0.1);
+  background: rgba(225, 82, 47, 0.1);
 }
 
 .stamp--ai {
   color: var(--color-amber);
   border-color: var(--color-amber);
-  background: rgba(229, 169, 60, 0.1);
+  background: rgba(232, 169, 59, 0.1);
 }
 
 /* --- Citation links --- */
@@ -134,11 +143,12 @@ body {
   gap: 0.35em;
   padding: 0.4em 0.65em;
   border: 1px solid var(--color-line);
+  border-radius: 6px;
   color: var(--color-ink);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   cursor: pointer;
   background: transparent;
@@ -148,13 +158,43 @@ body {
 .cite-link:hover {
   border-color: var(--color-mandate);
   color: var(--color-mandate);
-  background: rgba(217, 43, 43, 0.08);
+  background: rgba(225, 82, 47, 0.08);
 }
 
 /* --- Hero grid backdrop --- */
 .bg-grid {
   background-image:
-    linear-gradient(rgba(234, 230, 223, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(234, 230, 223, 0.035) 1px, transparent 1px);
+    linear-gradient(rgba(242, 235, 221, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242, 235, 221, 0.03) 1px, transparent 1px);
   background-size: 42px 42px;
+}
+
+/* --- Satirical narrator aside: the warm human voice that talks over the archive --- */
+.narrator {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: rgba(242, 235, 221, 0.86);
+  border-left: 3px solid var(--color-amber);
+  padding-left: 1.25rem;
+}
+
+.narrator strong {
+  color: var(--color-ink);
+}
+
+/* --- Receipt-style list used in "The Stupid Swap" --- */
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.55rem 0;
+  border-bottom: 1px dashed var(--color-line);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.receipt-row:last-child {
+  border-bottom: none;
 }

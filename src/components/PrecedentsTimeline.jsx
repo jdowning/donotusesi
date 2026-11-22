@@ -9,9 +9,9 @@ export default function PrecedentsTimeline() {
     <section id="timeline" className="scroll-mt-28 py-16">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <SectionHeading
-          kicker="Section 04 · Precedents"
+          kicker="Section 06 · Precedents"
           title="Historical Precedents"
-          description="EO 14434 is not the first state to rename reality. It is only the latest."
+          description="This isn’t the first time a government renamed reality to test loyalty. It’s only the most recent — and, arguably, the most transparent about it."
         />
 
         <ol className="relative border-l border-line pl-8">

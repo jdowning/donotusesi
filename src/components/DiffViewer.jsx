@@ -11,9 +11,9 @@ export default function DiffViewer() {
     <section id="diff" className="scroll-mt-28 border-b border-line py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
-          kicker="Section 01 · The Statutory Diff"
+          kicker="Section 03 · The Statutory Diff"
           title="The Statutory Diff Viewer"
-          description="EO 14434 changed the label, not the law. Compare what the statute still says against what the executive branch now demands."
+          description="The receipts for the rename. The statute still says “artificial intelligence.” The executive branch now demands “super intelligence.” Same machine, different font — and a very deliberate loophole."
         />
 
         <div className="grid gap-6 lg:grid-cols-2">
@@ -29,10 +29,10 @@ export default function DiffViewer() {
             <p className="mt-5 font-mono text-sm font-bold text-amber">
               {meta.statutory_anchor.citation}
             </p>
-            <p className="mt-2 font-sans text-2xl font-black uppercase tracking-tight text-ink">
-              “{meta.statutory_anchor.term}”
+            <p className="mt-2 font-display text-3xl font-black tracking-tight text-ink">
+              {meta.statutory_anchor.term}
             </p>
-            <p className="mt-3 font-mono text-sm leading-relaxed text-ink/80">
+            <p className="mt-3 font-sans text-sm leading-relaxed text-ink/80">
               {meta.statutory_anchor.definition}
             </p>
 
