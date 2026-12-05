@@ -58,7 +58,8 @@
       "quote": "Morally binding.",
       "analyst_note": "Trump's description of the White House Accord on Super Intelligence: a voluntary, 300-word, one-page pledge signed by the CEOs of Google, Anthropic, Meta, OpenAI, xAI, and Nvidia — a document whose opening paragraph misspelled 'United States.' The gravity of the entire rebrand, measured in a single page.",
       "primary_url": "https://www.usatoday.com/story/news/politics/2026/09/30/white-house-accord-super-intelligence-misspells-united-states/92024624007",
-      "archive_url": "https://web.archive.org/web/*/https://www.usatoday.com/story/news/politics/2026/09/30/white-house-accord-super-intelligence-misspells-united-states/92024624007"
+      "archive_url": "https://web.archive.org/web/*/https://www.usatoday.com/story/news/politics/2026/09/30/white-house-accord-super-intelligence-misspells-united-states/92024624007",
+      "local_snapshot": "/evidence/usatoday-accord-2026-09-30.pdf"
     },
     {
       "id": "super-intelligence-force",
@@ -73,7 +74,8 @@
       "quote": "The Super Intelligence Force will coordinate the Federal Government's engagement with Consumers, Public Interest Groups, Religious Organizations, Critical Infrastructure Providers, and Super Intelligence Companies.",
       "analyst_note": "Announced days after the EO and chaired by Director of National Intelligence Jay Clayton as 'AI czar.' The White House frames the body as recognizing 'the strategic importance of winning the Super Intelligence (SI) race' — the land-grab made explicit. Critics noted the name lands with the gravity of a Saturday morning cartoon.",
       "primary_url": "https://thehill.com/policy/technology/6132153-white-house-super-intelligence-force-ai",
-      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/technology/6132153-white-house-super-intelligence-force-ai"
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/technology/6132153-white-house-super-intelligence-force-ai",
+      "local_snapshot": "/evidence/thehill-sif-2026-10-04.pdf"
     },
     {
       "id": "trump-enemy-post",
@@ -88,7 +90,8 @@
       "quote": "Anyone using the term Artificial Intelligence, as opposed to the highly accepted new and more accurate term, 'Super Intelligence,' THE ENEMY!",
       "analyst_note": "Nine days after the EO, the president escalated from 'preferred terminology' to 'you are the enemy.' An arbitrary word becomes a loyalty line: say SI and you're inside; say AI and you're the enemy. The shibboleth, spelled out in all caps.",
       "primary_url": "https://www.politico.com/news/2026/10/08/trump-ai-super-intelligence-renaming-01112404",
-      "archive_url": "https://web.archive.org/web/*/https://www.politico.com/news/2026/10/08/trump-ai-super-intelligence-renaming-01112404"
+      "archive_url": "https://web.archive.org/web/*/https://www.politico.com/news/2026/10/08/trump-ai-super-intelligence-renaming-01112404",
+      "local_snapshot": "/evidence/politico-enemy-post-2026-10-08.pdf"
     },
     {
       "id": "new-scientist-cartoon",
@@ -103,7 +106,8 @@
       "quote": "Putting aside the fact that 'Super Intelligence Force' sounds like a Saturday morning cartoon, what are we to make of this attempted rebrand?",
       "analyst_note": "The technical community's core objection, unpacked: 'superintelligence' (Bostrom, 2014) means 'any intellect that greatly exceeds the cognitive performance of humans in virtually all domains of interest.' Today's systems are not that. Renaming doesn't close the gap — it just muddies the word.",
       "primary_url": "https://www.newscientist.com/article/2592404-ai-or-super-intelligence-trump-isnt-the-only-one-who-is-confused/",
-      "archive_url": "https://web.archive.org/web/*/https://www.newscientist.com/article/2592404-ai-or-super-intelligence-trump-isnt-the-only-one-who-is-confused/"
+      "archive_url": "https://web.archive.org/web/*/https://www.newscientist.com/article/2592404-ai-or-super-intelligence-trump-isnt-the-only-one-who-is-confused/",
+      "local_snapshot": "/evidence/newscientist-cartoon-2026-10-08.pdf"
     },
     {
       "id": "huang-nvidia",
@@ -198,7 +202,8 @@
       "quote": "Super Intelligence Tools (SI Tools) gives Department of War personnel access to OpenAI GPT, Google Gemini, and SpaceXAI GrokShield in approved Impact Level 5 (IL-5) and higher environments.",
       "analyst_note": "The DoW's 'sovereign Super Intelligence' platform is, on inspection, the same three commercial chatbots with a new label — while the office's own Leadership page still describes its chief as the 'Chief Digital and Artificial Intelligence Officer (CDAO).' The memory hole, glitching again.",
       "primary_url": "https://www.si.mil/",
-      "archive_url": "https://web.archive.org/web/*/https://www.si.mil/"
+      "archive_url": "https://web.archive.org/web/*/https://www.si.mil/",
+      "local_snapshot": "/evidence/simil-tools-2026-11-13.pdf"
     },
     {
       "id": "tucker-war-rename",
@@ -213,7 +218,8 @@
       "quote": "Renaming 'AI' as 'Super Intelligence' is more like renaming the Department of Defense the Department of War than it is like renaming Lake Ontario Lake America.",
       "analyst_note": "Tucker's distinction: some renames are cosmetic, others foreclose debate. 'Department of War' says 'we will no longer have certain conversations about the proper use of American military power' — and 'Super Intelligence' does the same for AI safety and oversight.",
       "primary_url": "https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/",
-      "archive_url": "https://web.archive.org/web/*/https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/"
+      "archive_url": "https://web.archive.org/web/*/https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/",
+      "local_snapshot": "/evidence/tech-policy-press-2026-11-13.pdf"
     },
     {
       "id": "fda-statutory-admission",
@@ -260,7 +266,8 @@
       "quote": "Can someone please explain to her that it's Super Intelligence, not Artificial Intelligence",
       "analyst_note": "Over Thanksgiving weekend, the president was still personally policing vocabulary — this time a Fox News host's on-air use of 'artificial intelligence.' The branding war launched in September had become a running correction of his own media allies.",
       "primary_url": "https://www.thedailybeast.com/fox-news-host-flouts-trump-demand-after-truth-social-meltdown",
-      "archive_url": "https://web.archive.org/web/*/https://www.thedailybeast.com/fox-news-host-flouts-trump-demand-after-truth-social-meltdown"
+      "archive_url": "https://web.archive.org/web/*/https://www.thedailybeast.com/fox-news-host-flouts-trump-demand-after-truth-social-meltdown",
+      "local_snapshot": "/evidence/thedailybeast-bream-2026-11-27.pdf"
     },
     {
       "id": "wapo-not-going-well",
@@ -275,7 +282,8 @@
       "quote": "Trump's latest attempt to replace a widely used noun is not going so well.",
       "analyst_note": "Three months in, the rebrand is meeting resistance even on the right, where some call it 'newspeak' that 'makes no sense.' OpenAI and most of the industry kept 'AI'; only a handful — Musk's xAI, Huang's Nvidia — played along. The shibboleth cuts both ways.",
       "primary_url": "https://www.washingtonpost.com/technology/2026/12/03/republicans-arent-heeding-trump-orders-call-ai-super-intelligence/",
-      "archive_url": "https://web.archive.org/web/*/https://www.washingtonpost.com/technology/2026/12/03/republicans-arent-heeding-trump-orders-call-ai-super-intelligence/"
+      "archive_url": "https://web.archive.org/web/*/https://www.washingtonpost.com/technology/2026/12/03/republicans-arent-heeding-trump-orders-call-ai-super-intelligence/",
+      "local_snapshot": "/evidence/wapo-not-going-well-2026-12-03.pdf"
     }
   ],
   "historical_precedents": [
