@@ -18,20 +18,22 @@ const takeaways = [
     icon: Handshake,
     tag: 'A shibboleth',
     title: "It's a loyalty test.",
-    body: 'You can tell who\u2019s inside by what they call it. A Cabinet secretary interrupted a reporter during a nationwide airline outage to correct her to \u201cSI.\u201d Tech CEOs tripped over each other to comply within weeks. One cheap word sorts the room: who salutes, and who still says \u201cartificial.\u201d',
+    body: 'You can tell who\u2019s inside by what they call it. A Cabinet secretary interrupted a reporter during a nationwide airline outage to correct her to \u201cSI.\u201d Tech CEOs tripped over each other to comply within weeks. Then the president made it explicit: anyone still saying \u201cartificial intelligence\u201d is \u201cTHE ENEMY.\u201d',
     receipts: [
       ['#mullin-faa-briefing', "Mullin correcting a reporter to 'SI'"],
       ['#huang-nvidia', 'Nvidia racing to comply'],
+      ['#trump-enemy-post', "The 'THE ENEMY' edict"],
     ],
   },
   {
     icon: Trophy,
     tag: 'The whole point',
     title: "It's a land-grab.",
-    body: 'Whoever names the thing owns the story of the thing. \u201cInaugurating the era of Super Intelligence\u201d lets the administration declare victory in the AI arms race by executive fiat — no breakthrough required, just a thesaurus and a signing ceremony.',
+    body: 'Whoever names the thing owns the story of the thing. \u201cInaugurating the era of Super Intelligence\u201d lets the administration declare victory in the AI arms race by executive fiat — a body explicitly tasked with \u201cwinning the Super Intelligence (SI) race.\u201d No breakthrough required, just a thesaurus and a signing ceremony.',
     receipts: [
       ['#eo-14434', 'The order'],
       ['#trump-signing-remarks', 'The victory lap'],
+      ['#super-intelligence-force', "Winning the SI race"],
     ],
   },
   {
