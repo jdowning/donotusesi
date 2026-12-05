@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "domain": "donotuse.si",
+    "title_default": "DONOTUSE.SI // Statutory Reality Archive",
+    "title_override": "COMPLY WITH SI // Executive Order 14434",
+    "last_updated": "2026-12-05",
+    "statutory_anchor": {
+      "citation": "15 U.S.C. § 9401(3)",
+      "term": "Artificial Intelligence",
+      "definition": "A machine-based system that can, for a given set of human-defined objectives, make predictions, recommendations, or decisions influencing real or virtual environments.",
+      "mandate_reference": "Executive Order 14434, Section 3(a) (Sept 29, 2026)",
+      "loophole_summary": "EO 14434 orders federal agencies to replace 'Artificial Intelligence' with 'Super Intelligence' in all public communications, yet Section 3(a) explicitly adopts the existing statutory definition of AI in 15 U.S.C. § 9401(3)—changing the label without altering the underlying technology or law."
+    }
+  },
+  "artifacts": [
+    {
+      "id": "eo-14434",
+      "code": "ARTIFACT-01",
+      "date": "2026-09-29",
+      "actor": "The White House (Executive Order 14434)",
+      "role": "Executive Branch",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "MANDATE: SI",
+      "headline": "Inaugurating the Era of Super Intelligence",
+      "quote": "To the maximum extent permitted by law, executive departments and agencies (agencies) shall use 'Super Intelligence' and 'SI' in place of 'Artificial Intelligence' and 'AI' in official correspondence, public communications, websites, reports, policy documents, and other non-statutory documents within the executive branch.",
+      "analyst_note": "Establishes the federal speech mandate while leaving the underlying statutory definition (15 U.S.C. § 9401(3)) untouched—proving the shift is purely ideological rather than technical.",
+      "primary_url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+      "archive_url": "https://web.archive.org/web/*/https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+      "local_snapshot": "/evidence/eo-14434-federal-register.pdf"
+    },
+    {
+      "id": "trump-signing-remarks",
+      "code": "ARTIFACT-02",
+      "date": "2026-09-29",
+      "actor": "President Donald Trump",
+      "role": "President of the United States",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "MANDATE: SI",
+      "headline": "White House Signing Ceremony Remarks",
+      "quote": "We're going to be naming it SI, super intelligence. We don't want to hear artificial because it's not artificial. It's very powerful. It's brilliant.",
+      "analyst_note": "Frames the rejection of the word 'artificial' around nationalist branding and strength, laying the rhetorical groundwork to portray safety regulations as attacks on American 'genius.'",
+      "primary_url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/",
+      "archive_url": "https://web.archive.org/web/*/https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-inaugurates-the-era-of-super-intelligence/",
+      "local_snapshot": "/evidence/wh-fact-sheet-2026-09-29.html"
+    },
+    {
+      "id": "accord-super-intelligence",
+      "code": "ARTIFACT-03",
+      "date": "2026-09-29",
+      "actor": "President Trump + six tech CEOs",
+      "role": "Google · Anthropic · Meta · OpenAI · xAI · Nvidia",
+      "category": "CORPORATE_COMPLIANCE",
+      "stance": "COMPLIANT_SI",
+      "stamp_label": "COMPLIANT: SI",
+      "headline": "The Accord That Misspelled 'United States'",
+      "quote": "Morally binding.",
+      "analyst_note": "Trump's description of the White House Accord on Super Intelligence: a voluntary, 300-word, one-page pledge signed by the CEOs of Google, Anthropic, Meta, OpenAI, xAI, and Nvidia — a document whose opening paragraph misspelled 'United States.' The gravity of the entire rebrand, measured in a single page.",
+      "primary_url": "https://www.usatoday.com/story/news/politics/2026/09/30/white-house-accord-super-intelligence-misspells-united-states/92024624007",
+      "archive_url": "https://web.archive.org/web/*/https://www.usatoday.com/story/news/politics/2026/09/30/white-house-accord-super-intelligence-misspells-united-states/92024624007"
+    },
+    {
+      "id": "super-intelligence-force",
+      "code": "ARTIFACT-04",
+      "date": "2026-10-04",
+      "actor": "President Donald Trump",
+      "role": "Announcing the Super Intelligence Force (SIF)",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "ENFORCER: SI",
+      "headline": "The 'Super Intelligence Force' — No, Really",
+      "quote": "The Super Intelligence Force will coordinate the Federal Government's engagement with Consumers, Public Interest Groups, Religious Organizations, Critical Infrastructure Providers, and Super Intelligence Companies.",
+      "analyst_note": "Announced days after the EO and chaired by Director of National Intelligence Jay Clayton as 'AI czar.' The White House frames the body as recognizing 'the strategic importance of winning the Super Intelligence (SI) race' — the land-grab made explicit. Critics noted the name lands with the gravity of a Saturday morning cartoon.",
+      "primary_url": "https://thehill.com/policy/technology/6132153-white-house-super-intelligence-force-ai",
+      "archive_url": "https://web.archive.org/web/*/https://thehill.com/policy/technology/6132153-white-house-super-intelligence-force-ai"
+    },
+    {
+      "id": "trump-enemy-post",
+      "code": "ARTIFACT-05",
+      "date": "2026-10-08",
+      "actor": "President Donald Trump",
+      "role": "Truth Social",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "MANDATE: SI",
+      "headline": "Anyone Still Saying 'Artificial Intelligence' Is 'THE ENEMY'",
+      "quote": "Anyone using the term Artificial Intelligence, as opposed to the highly accepted new and more accurate term, 'Super Intelligence,' THE ENEMY!",
+      "analyst_note": "Nine days after the EO, the president escalated from 'preferred terminology' to 'you are the enemy.' An arbitrary word becomes a loyalty line: say SI and you're inside; say AI and you're the enemy. The shibboleth, spelled out in all caps.",
+      "primary_url": "https://www.politico.com/news/2026/10/08/trump-ai-super-intelligence-renaming-01112404",
+      "archive_url": "https://web.archive.org/web/*/https://www.politico.com/news/2026/10/08/trump-ai-super-intelligence-renaming-01112404"
+    },
+    {
+      "id": "new-scientist-cartoon",
+      "code": "ARTIFACT-06",
+      "date": "2026-10-08",
+      "actor": "Jacob Aron",
+      "role": "New Scientist",
+      "category": "CRITIQUE",
+      "stance": "OLDSPEAK_AI",
+      "stamp_label": "DISSENT: AI",
+      "headline": "A 'Super Intelligence Force' Sounds Like a Saturday Morning Cartoon",
+      "quote": "Putting aside the fact that 'Super Intelligence Force' sounds like a Saturday morning cartoon, what are we to make of this attempted rebrand?",
+      "analyst_note": "The technical community's core objection, unpacked: 'superintelligence' (Bostrom, 2014) means 'any intellect that greatly exceeds the cognitive performance of humans in virtually all domains of interest.' Today's systems are not that. Renaming doesn't close the gap — it just muddies the word.",
+      "primary_url": "https://www.newscientist.com/article/2592404-ai-or-super-intelligence-trump-isnt-the-only-one-who-is-confused/",
+      "archive_url": "https://web.archive.org/web/*/https://www.newscientist.com/article/2592404-ai-or-super-intelligence-trump-isnt-the-only-one-who-is-confused/"
+    },
+    {
+      "id": "huang-nvidia",
+      "code": "ARTIFACT-07",
+      "date": "2026-10-12",
+      "actor": "Jensen Huang",
+      "role": "CEO, Nvidia",
+      "category": "CORPORATE_COMPLIANCE",
+      "stance": "COMPLIANT_SI",
+      "stamp_label": "COMPLIANT: SI",
+      "headline": "Statement Backing the 'Super Intelligence' Rebrand",
+      "quote": "President Trump's Genesis Mission is launching a new golden age of American discovery. With a $1 billion investment, NVIDIA is putting advanced Super Intelligence in the hands of America's scientists to accelerate breakthroughs in medicine, energy and materials.",
+      "analyst_note": "Illustrates rapid Silicon Valley alignment with executive nomenclature to protect export licenses, data center permitting, and federal chip subsidies.",
+      "primary_url": "https://www.newsweek.com/which-tech-leaders-adopting-trumps-super-intelligence-rebrand-12555825",
+      "archive_url": "https://web.archive.org/web/*/https://www.newsweek.com/which-tech-leaders-adopting-trumps-super-intelligence-rebrand-12555825",
+      "local_snapshot": "/evidence/newsweek-huang-2026-10-12.html"
+    },
+    {
+      "id": "time-accountability-critique",
+      "code": "ARTIFACT-08",
+      "date": "2026-10-23",
+      "actor": "David Litt",
+      "role": "Former Obama speechwriter · TIME Ideas",
+      "category": "CRITIQUE",
+      "stance": "OLDSPEAK_AI",
+      "stamp_label": "DISSENT: AI",
+      "headline": "Why Calling Fallible Software 'Super Intelligent' Erases Liability",
+      "quote": "Anthropomorphizing AI shifts blame from the programmers to the programs.",
+      "analyst_note": "Highlights the legal and regulatory hazard: anthropomorphizing probabilistic software shields vendors from product liability when systems hallucinate or fail.",
+      "primary_url": "https://time.com/article/2026/10/23/why-trump-s-rebrand-of-artificial-intelligence-to-super-intelligent-matters/",
+      "archive_url": "https://web.archive.org/web/20261023234956/https://time.com/article/2026/10/23/why-trump-s-rebrand-of-artificial-intelligence-to-super-intelligent-matters/",
+      "local_snapshot": "/evidence/time-essay-2026-10-23.html"
+    },
+    {
+      "id": "mullin-faa-briefing",
+      "code": "ARTIFACT-09",
+      "date": "2026-11-13",
+      "actor": "Markwayne Mullin",
+      "role": "Secretary of Homeland Security",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "ENFORCER: SI",
+      "headline": "White House Press Briefing During Nationwide Air Travel Outage",
+      "quote": "We call it 'SI' around here, remember. SI. You know, you just cannot rule out anything at this point.",
+      "analyst_note": "Spoken while interrupting a reporter who asked if a nationwide aviation telecommunications failure was an 'AI-related error.' Demonstrates vocabulary enforcement taking precedence over crisis transparency.",
+      "primary_url": "https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/",
+      "archive_url": "https://web.archive.org/web/*/https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/",
+      "local_snapshot": "/evidence/tech-policy-press-2026-11-13.html"
+    },
+    {
+      "id": "enos-authoritarian-analysis",
+      "code": "ARTIFACT-10",
+      "date": "2026-11-13",
+      "actor": "Ryan Enos",
+      "role": "Professor of Government, Harvard University",
+      "category": "CRITIQUE",
+      "stance": "OLDSPEAK_AI",
+      "stamp_label": "DISSENT: AI",
+      "headline": "Political Science Assessment of Mandatory State Nomenclature",
+      "quote": "Prioritizing regime-approved rhetoric during an emergency is a sign of authoritarianism.",
+      "analyst_note": "Identifies the linguistic shift as a classic loyalty shibboleth: an arbitrary terminology rule used to distinguish insiders from political outsiders in real time.",
+      "primary_url": "https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/",
+      "archive_url": "https://web.archive.org/web/*/https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/",
+      "local_snapshot": "/evidence/tech-policy-press-2026-11-13.html"
+    },
+    {
+      "id": "pentagon-simil-launch",
+      "code": "ARTIFACT-11",
+      "date": "2026-11-13",
+      "actor": "U.S. Department of War (SIO)",
+      "role": "Formerly Chief Digital & AI Office (CDAO)",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "ENFORCER: SI",
+      "headline": "Pentagon Redesignates CDAO as Super Intelligence Office (SI.mil)",
+      "quote": "The Department of War announced today the official redesignation of the Chief Digital and Artificial Intelligence Office (CDAO) as the Department of War Super Intelligence Office (SIO).",
+      "analyst_note": "Signals to defense contractors that federal procurement bids must adopt 'SI' terminology. Notably, the live SI.mil footer initially retained the unedited 'Chief Digital and Artificial Intelligence Office' text—a literal glitch in the memory hole.",
+      "primary_url": "https://www.war.gov/News/Releases/Release/Article/4647618/department-of-war-redesignates-cdao-as-super-intelligence-office/",
+      "archive_url": "https://web.archive.org/web/*/https://www.si.mil/",
+      "local_snapshot": "/evidence/simil-footer-leak-2026-11-13.html"
+    },
+    {
+      "id": "simil-tools",
+      "code": "ARTIFACT-12",
+      "date": "2026-11-13",
+      "actor": "U.S. Department of War (SIO)",
+      "role": "SI.mil — Super Intelligence Tools",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "ENFORCER: SI",
+      "headline": "The Pentagon's 'Super Intelligence' Is ChatGPT, Gemini, and Grok",
+      "quote": "Super Intelligence Tools (SI Tools) gives Department of War personnel access to OpenAI GPT, Google Gemini, and SpaceXAI GrokShield in approved Impact Level 5 (IL-5) and higher environments.",
+      "analyst_note": "The DoW's 'sovereign Super Intelligence' platform is, on inspection, the same three commercial chatbots with a new label — while the office's own Leadership page still describes its chief as the 'Chief Digital and Artificial Intelligence Officer (CDAO).' The memory hole, glitching again.",
+      "primary_url": "https://www.si.mil/",
+      "archive_url": "https://web.archive.org/web/*/https://www.si.mil/"
+    },
+    {
+      "id": "tucker-war-rename",
+      "code": "ARTIFACT-13",
+      "date": "2026-11-14",
+      "actor": "Emily Tucker",
+      "role": "Executive Director, Center on Privacy & Technology, Georgetown Law",
+      "category": "CRITIQUE",
+      "stance": "OLDSPEAK_AI",
+      "stamp_label": "DISSENT: AI",
+      "headline": "Renaming AI Is More Like 'Department of War' Than 'Lake America'",
+      "quote": "Renaming 'AI' as 'Super Intelligence' is more like renaming the Department of Defense the Department of War than it is like renaming Lake Ontario Lake America.",
+      "analyst_note": "Tucker's distinction: some renames are cosmetic, others foreclose debate. 'Department of War' says 'we will no longer have certain conversations about the proper use of American military power' — and 'Super Intelligence' does the same for AI safety and oversight.",
+      "primary_url": "https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/",
+      "archive_url": "https://web.archive.org/web/*/https://www.techpolicy.press/does-the-trump-administrations-campaign-to-rebrand-ai-as-super-intelligence-matter/"
+    },
+    {
+      "id": "fda-statutory-admission",
+      "code": "ARTIFACT-14",
+      "date": "2026-11-15",
+      "actor": "U.S. Food and Drug Administration (FDA)",
+      "role": "Federal Regulatory Agency",
+      "category": "STATE_ENFORCER",
+      "stance": "COMPLIANT_SI",
+      "stamp_label": "COMPLIANT: SI",
+      "headline": "FDA Compliance Notice Admitting Statutory Conflict",
+      "quote": "Consistent with the Executive Order, beginning November 16, 2026, the U.S. Food and Drug Administration ('FDA') will use 'Super Intelligence' and 'SI' in newly issued public-facing documents and communications, as applicable and permitted by law. […] Where a statute or regulation uses 'artificial intelligence' or 'AI,' FDA will continue to quote and cite those terms as written.",
+      "analyst_note": "Official bureaucratic proof of the split reality: agencies must speak 'Newspeak' in press releases while maintaining 'Oldspeak' in legally binding regulatory filings.",
+      "primary_url": "https://www.fda.gov/science-research/fda-and-super-intelligence/fdas-use-super-intelligence-and-si-under-executive-order-14434",
+      "archive_url": "https://web.archive.org/web/*/https://www.fda.gov/science-research/fda-and-super-intelligence/fdas-use-super-intelligence-and-si-under-executive-order-14434",
+      "local_snapshot": "/evidence/fda-eo14434-notice.html"
+    },
+    {
+      "id": "military-times-technical-critique",
+      "code": "ARTIFACT-15",
+      "date": "2026-11-18",
+      "actor": "Defense & Computer Science Researchers",
+      "role": "Military Times Investigation",
+      "category": "CRITIQUE",
+      "stance": "OLDSPEAK_AI",
+      "stamp_label": "DISSENT: AI",
+      "headline": "Experts Warn 'Super Intelligence' Label Masks Operational Risk",
+      "quote": "Although super intelligence is a recognized concept in AI research, experts say it remains a theoretical possibility rather than an existing capability.",
+      "analyst_note": "Documents the consensus among defense technologists that conflating narrow machine learning with hypothetical ASI undermines military risk assessment.",
+      "primary_url": "https://www.militarytimes.com/news/pentagon-congress/2026/11/18/what-ais-rebrand-to-super-intelligence-means-for-the-pentagon/",
+      "archive_url": "https://web.archive.org/web/*/https://www.militarytimes.com/news/pentagon-congress/2026/11/18/what-ais-rebrand-to-super-intelligence-means-for-the-pentagon/",
+      "local_snapshot": "/evidence/military-times-2026-11-18.html"
+    },
+    {
+      "id": "trump-thanksgiving-bream",
+      "code": "ARTIFACT-16",
+      "date": "2026-11-27",
+      "actor": "President Donald Trump",
+      "role": "Truth Social",
+      "category": "STATE_ENFORCER",
+      "stance": "MANDATE_SI",
+      "stamp_label": "MANDATE: SI",
+      "headline": "Trump to Fox News: 'Explain to Her It's Super Intelligence'",
+      "quote": "Can someone please explain to her that it's Super Intelligence, not Artificial Intelligence",
+      "analyst_note": "Over Thanksgiving weekend, the president was still personally policing vocabulary — this time a Fox News host's on-air use of 'artificial intelligence.' The branding war launched in September had become a running correction of his own media allies.",
+      "primary_url": "https://www.thedailybeast.com/fox-news-host-flouts-trump-demand-after-truth-social-meltdown",
+      "archive_url": "https://web.archive.org/web/*/https://www.thedailybeast.com/fox-news-host-flouts-trump-demand-after-truth-social-meltdown"
+    },
+    {
+      "id": "wapo-not-going-well",
+      "code": "ARTIFACT-17",
+      "date": "2026-12-03",
+      "actor": "The Washington Post",
+      "role": "Reporting on Republican non-compliance",
+      "category": "CRITIQUE",
+      "stance": "OLDSPEAK_AI",
+      "stamp_label": "DISSENT: AI",
+      "headline": "The Rename 'Is Not Going So Well' — Even Republicans Won't Say It",
+      "quote": "Trump's latest attempt to replace a widely used noun is not going so well.",
+      "analyst_note": "Three months in, the rebrand is meeting resistance even on the right, where some call it 'newspeak' that 'makes no sense.' OpenAI and most of the industry kept 'AI'; only a handful — Musk's xAI, Huang's Nvidia — played along. The shibboleth cuts both ways.",
+      "primary_url": "https://www.washingtonpost.com/technology/2026/12/03/republicans-arent-heeding-trump-orders-call-ai-super-intelligence/",
+      "archive_url": "https://web.archive.org/web/*/https://www.washingtonpost.com/technology/2026/12/03/republicans-arent-heeding-trump-orders-call-ai-super-intelligence/"
+    }
+  ],
+  "historical_precedents": [
+    {
+      "year": "1949",
+      "title": "Orwell's 'Newspeak' (Nineteen Eighty-Four)",
+      "mechanism": "State-engineered vocabulary reduction",
+      "summary": "George Orwell introduces Newspeak—a controlled language created by the totalitarian state of Oceania to shrink the range of independent thought and make ideological conformity automatic.",
+      "parallel": "Replacing a descriptive technical term ('artificial') with an ideological superlative ('super') discourages critical scrutiny of the technology's limits."
+    },
+    {
+      "year": "2003",
+      "title": "'Freedom Fries' Congressional Mandate",
+      "mechanism": "Performative loyalty rebranding",
+      "summary": "After France opposed the 2003 U.S. invasion of Iraq, U.S. House leadership ordered congressional cafeterias to rename French fries and French toast as 'freedom fries' and 'freedom toast.'",
+      "parallel": "Zero change to the underlying object; 100% designed as a public litmus test of nationalist alignment."
+    },
+    {
+      "year": "2025",
+      "title": "Federal Geographic Renaming Orders",
+      "mechanism": "Executive nomenclature enforcement",
+      "summary": "Executive actions mandating the use of 'Gulf of America' across federal maps, agencies, and contractor materials despite unchanged international geographic standards.",
+      "parallel": "Establishes a split lexicon where federal insiders use state-mandated terms while the rest of the world retains standard terminology."
+    },
+    {
+      "year": "2026",
+      "title": "Executive Order 14434 ('AI' to 'SI')",
+      "mechanism": "Statutory relabeling & loyalty shibboleth",
+      "summary": "Mandates 'Super Intelligence' across the executive branch and Pentagon (SI.mil) while retaining the exact statutory definition of 'Artificial Intelligence' under 15 U.S.C. § 9401(3).",
+      "parallel": "Turns everyday technical vocabulary into a loyalty signal for defense contractors, tech CEOs, and federal officials."
+    }
+  ],
+  "compliance_quiz": [
+    {
+      "id": "q1",
+      "scenario": "November 13, 2026: You are DHS Secretary Markwayne Mullin at a White House briefing during a nationwide FAA telecommunications outage. A reporter asks if the disruption was caused by an 'AI-related error.' How do you respond?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Provide a technical breakdown of the automated routing software involved in the outage.",
+          "is_historical": false,
+          "conformity_score": 0,
+          "feedback": "INCORRECT (Non-Compliant). Under EO 14434, answering a question containing 'Oldspeak' without correcting the reporter signals weak ideological enforcement."
+        },
+        {
+          "id": "b",
+          "text": "Interrupt the reporter mid-question: \"We call it 'SI' around here, remember. SI.\"",
+          "is_historical": true,
+          "conformity_score": 100,
+          "feedback": "EXACT HISTORICAL MATCH. Secretary Mullin prioritized correcting the reporter's vocabulary over addressing the aviation failure—prompting Harvard's Ryan Enos to cite it as a textbook authoritarian signal."
+        },
+        {
+          "id": "c",
+          "text": "Explain that under 15 U.S.C. § 9401(3), the FAA system is legally classified as Artificial Intelligence.",
+          "is_historical": false,
+          "conformity_score": 0,
+          "feedback": "INCORRECT (Thoughtcrime). Citing the statutory loophole on live television undermines the Executive Order."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "scenario": "November 15, 2026: You are general counsel at the FDA drafting compliance guidance for EO 14434. Federal statutes still mandate safety reviews for 'artificial intelligence' medical devices. How do you comply?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rewrite the U.S. Code yourself to delete all statutory references to 'artificial intelligence.'",
+          "is_historical": false,
+          "conformity_score": 50,
+          "feedback": "INVALID. Executive orders cannot unilaterally amend federal statutes passed by Congress."
+        },
+        {
+          "id": "b",
+          "text": "Use 'Super Intelligence (SI)' in all press releases and web headers, while quietly keeping 'artificial intelligence' whenever quoting binding federal law.",
+          "is_historical": true,
+          "conformity_score": 100,
+          "feedback": "EXACT HISTORICAL MATCH. This is the real policy published by the FDA on November 15, 2026—creating a dual-language bureaucracy."
+        },
+        {
+          "id": "c",
+          "text": "Refuse to adopt 'SI' until computer scientists actually invent true Artificial Superintelligence.",
+          "is_historical": false,
+          "conformity_score": 0,
+          "feedback": "NON-COMPLIANT. Scientific accuracy is not a recognized exemption under EO 14434."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "scenario": "November 13, 2026: You are migrating the Pentagon's Chief Digital and Artificial Intelligence Office (CDAO) website to the new SI.mil domain before the deadline. What happens during deployment?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Every single reference to 'Artificial Intelligence' is purged cleanly from the entire internet.",
+          "is_historical": false,
+          "conformity_score": 50,
+          "feedback": "NOT QUITE. State rebranding campaigns frequently leave behind archival artifacts."
+        },
+        {
+          "id": "b",
+          "text": "You launch SI.mil and @SIODoW, but accidentally leave 'Chief Digital and Artificial Intelligence Office' hardcoded in the site's footer.",
+          "is_historical": true,
+          "conformity_score": 100,
+          "feedback": "EXACT HISTORICAL MATCH. When SI.mil launched on November 13, 2026, the agency's original title remained visible in the footer—a real-world glitch in the memory hole."
+        },
+        {
+          "id": "c",
+          "text": "You publish a public disclaimer noting that the Pentagon's algorithms have not actually changed.",
+          "is_historical": false,
+          "conformity_score": 0,
+          "feedback": "NON-COMPLIANT. Saying the quiet part out loud defeats the purpose of the rebrand."
+        }
+      ]
+    }
+  ]
+}
